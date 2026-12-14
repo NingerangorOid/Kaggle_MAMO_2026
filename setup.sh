@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-echo "=== [1/3] Установка uv ==="
+echo "=== [1/3] Установка uv через системный pip ==="
 sudo apt-get update -y
-sudo apt-get install -y curl
-curl -LsSf https://astral.sh | sh
+sudo apt-get install -y python3-pip
+python3 -m pip install --user --upgrade uv
 export PATH="$HOME/.local/bin:$PATH"
 
 echo "=== [2/3] Установка Python 3.12 и создание .venv ==="
