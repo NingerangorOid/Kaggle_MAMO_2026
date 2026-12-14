@@ -12,7 +12,7 @@ uv venv --python 3.12 --seed .venv
 source .venv/bin/activate
 
 echo "=== [3/3] Установка зависимостей из requirements.txt ==="
-uv pip install -r requirements.txt
+pip install -r requirements.txt
 
 echo "=== Готово! Окружение .venv настроено. ==="
 echo "Для активации окружения выполните: source .venv/bin/activate"

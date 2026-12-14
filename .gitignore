@@ -1,6 +1,7 @@
 # Company data must never be committed.
 data/*
 !data/README.md
+!data/evaluate_sku.py
 !data/.gitkeep
 .venv/
 venv/
