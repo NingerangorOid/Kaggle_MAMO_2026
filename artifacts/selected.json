@@ -1,5 +1,5 @@
 {
-  "candidate": "blend:median12:0.5",
+  "candidate": "blend:robust_blend:0.25",
   "config": {
     "seed": 2026,
     "horizon": 3,
@@ -23,10 +23,10 @@
       "unit": null
     },
     "neural": {
-      "hidden": 64,
-      "epochs": 83,
+      "hidden": 128,
+      "epochs": 65,
       "batch_size": 512,
-      "learning_rate": 0.00055,
+      "learning_rate": 0.001,
       "l2": 0.0001,
       "residual_clip": 3.0
     },
@@ -70,5 +70,5 @@
     "official_evaluator_sha256": "9dd0cecd8e03e117d9ebb22f266fdad69b35d082fd574d9b75b8902b5d4c46f3"
   },
   "selection": "minimum pooled tuning WAPE; final 3 months excluded from selection",
-  "validation_seconds": 57.16
+  "validation_seconds": 31.891
 }

@@ -34,7 +34,7 @@ def statistical_forecasts(history, horizon=3):
     out["seasonal_damped"] = out["seasonal12"] + 0.5 * delta[:, None]
 
     # Финальный самый устойчивый бейзлайн: сглаживает сезонность за счёт устойчивой 6-месячной медианы
-    out["robust_blend"] = 0.13 * out["median6"] + 0.87 * out["seasonal_damped"]
+    out["robust_blend"] = 0.15 * out["median6"] + 0.85 * out["seasonal_damped"]
     return out
 
 
