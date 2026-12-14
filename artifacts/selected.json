@@ -1,0 +1,74 @@
+{
+  "candidate": "blend:median12:0.5",
+  "config": {
+    "seed": 2026,
+    "horizon": 3,
+    "seasonality": 12,
+    "min_history": 12,
+    "validation_origins": [
+      20,
+      23,
+      26,
+      29
+    ],
+    "holdout_origin": 32,
+    "mase_seasonality": 12,
+    "expected_skus": 1656,
+    "expected_months": 35,
+    "expected_submission_rows": 4968,
+    "columns": {
+      "sku": null,
+      "month": null,
+      "target": null,
+      "unit": null
+    },
+    "neural": {
+      "hidden": 64,
+      "epochs": 83,
+      "batch_size": 512,
+      "learning_rate": 0.00055,
+      "l2": 0.0001,
+      "residual_clip": 3.0
+    },
+    "blend_weights": [
+      0.0,
+      0.25,
+      0.5,
+      1.0
+    ]
+  },
+  "data_manifest": {
+    "files_sha256": {
+      "train.csv": "a603d44918bd00e9583f8e3b44e7fad7826d81958ce97bcc84dc07c1f9c615a3",
+      "test.csv": "ac5aeb40f3fc00e1f48f7ccf587588f7cb173dc2b8e0b3dc2828687c84ec947a",
+      "sample_submission.csv": "67b5bc2909dbe44c63761d2cf1429ad82fc2e6777da4af2ccf8b997a2b36052a"
+    },
+    "columns": {
+      "sku": "sku",
+      "month": null,
+      "target": null,
+      "unit": "unit"
+    },
+    "n_skus": 1656,
+    "n_months": 35,
+    "n_train_rows": 1656,
+    "n_observations": 57960,
+    "train_format": "wide",
+    "n_test_rows": 4968,
+    "start": "2019-01",
+    "end": "2021-11",
+    "future_months": [
+      "2021-12",
+      "2022-01",
+      "2022-02"
+    ],
+    "zero_fraction": 0.05781573498964803,
+    "negative_fraction": 0.00036231884057971015,
+    "all_zero_skus": 3,
+    "n_units": 14,
+    "top10_absolute_volume_share": 0.3156401516522018,
+    "official_evaluator_sha256": "9dd0cecd8e03e117d9ebb22f266fdad69b35d082fd574d9b75b8902b5d4c46f3"
+  },
+  "selection": "minimum pooled tuning WAPE; final 3 months excluded from selection",
+  "validation_seconds": 57.16
+}

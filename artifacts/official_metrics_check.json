@@ -1,0 +1,9 @@
+{
+  "matched": true,
+  "cutoff": "2021-08",
+  "wape": 0.2391919560342763,
+  "mase_median": 0.6930581103299838,
+  "mase_lt1_share": 0.6972087378640777,
+  "mase_valid_skus": 1648,
+  "evaluator_sha256": "9dd0cecd8e03e117d9ebb22f266fdad69b35d082fd574d9b75b8902b5d4c46f3"
+}

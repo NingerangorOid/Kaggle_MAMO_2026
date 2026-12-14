@@ -1,0 +1,126 @@
+[
+  {
+    "model": "blend:median12:0.5",
+    "pooled_wape": 0.308178460374392
+  },
+  {
+    "model": "blend:robust_blend:0.5",
+    "pooled_wape": 0.3091594742745626
+  },
+  {
+    "model": "blend:robust_blend:0.25",
+    "pooled_wape": 0.3116997659666397
+  },
+  {
+    "model": "blend:mean12:0.5",
+    "pooled_wape": 0.3140634177790641
+  },
+  {
+    "model": "blend:seasonal_damped:0.5",
+    "pooled_wape": 0.314077206411218
+  },
+  {
+    "model": "blend:last:0.5",
+    "pooled_wape": 0.3156392599880335
+  },
+  {
+    "model": "blend:seasonal12:0.5",
+    "pooled_wape": 0.3187485509461807
+  },
+  {
+    "model": "blend:seasonal_damped:0.25",
+    "pooled_wape": 0.321880741274343
+  },
+  {
+    "model": "blend:median12:0.25",
+    "pooled_wape": 0.32429790563282007
+  },
+  {
+    "model": "blend:mean3:0.5",
+    "pooled_wape": 0.32559046086134763
+  },
+  {
+    "model": "robust_blend",
+    "pooled_wape": 0.32606706376247097
+  },
+  {
+    "model": "blend:mean12:0.25",
+    "pooled_wape": 0.32753920456910546
+  },
+  {
+    "model": "blend:median3:0.5",
+    "pooled_wape": 0.33049551019619233
+  },
+  {
+    "model": "blend:mean6:0.5",
+    "pooled_wape": 0.3324532897669221
+  },
+  {
+    "model": "neural",
+    "pooled_wape": 0.33558957454518684
+  },
+  {
+    "model": "blend:seasonal12:0.25",
+    "pooled_wape": 0.33685475040973456
+  },
+  {
+    "model": "blend:last:0.25",
+    "pooled_wape": 0.3376044853667765
+  },
+  {
+    "model": "blend:median6:0.5",
+    "pooled_wape": 0.3400742447335602
+  },
+  {
+    "model": "seasonal_damped",
+    "pooled_wape": 0.3445723297868845
+  },
+  {
+    "model": "mean12",
+    "pooled_wape": 0.3576435052900218
+  },
+  {
+    "model": "blend:mean3:0.25",
+    "pooled_wape": 0.358718403995339
+  },
+  {
+    "model": "median12",
+    "pooled_wape": 0.3622102287292492
+  },
+  {
+    "model": "blend:median3:0.25",
+    "pooled_wape": 0.3685032636717712
+  },
+  {
+    "model": "blend:mean6:0.25",
+    "pooled_wape": 0.37108928626445586
+  },
+  {
+    "model": "seasonal12",
+    "pooled_wape": 0.37600533117345675
+  },
+  {
+    "model": "last",
+    "pooled_wape": 0.38181956744577616
+  },
+  {
+    "model": "blend:median6:0.25",
+    "pooled_wape": 0.38880971056282226
+  },
+  {
+    "model": "mean3",
+    "pooled_wape": 0.42127305392097725
+  },
+  {
+    "model": "mean6",
+    "pooled_wape": 0.4364474303514307
+  },
+  {
+    "model": "median3",
+    "pooled_wape": 0.4373026044370437
+  },
+  {
+    "model": "median6",
+    "pooled_wape": 0.4659470069259997
+  }
+]
