@@ -9,24 +9,16 @@ UTMN SKU Sales Forecast 2026.
 Для работы требуются зафиксированные версии библиотек из requirements.txt и Python 3.12.
 
 1. Клонирование репозитория и установка Python 3.12
+bash 
+sudo apt update
+sudo apt install git -y
 
-bash
+
 git clone https://github.com/NingerangorOid/Kaggle_MAMO_2026.git
 cd Kaggle_MAMO_2026
 
-sudo apt update && sudo apt install -y software-properties-common
-sudo add-apt-repository -y ppa:deadsnakes/ppa
-sudo apt update && sudo apt install -y python3.12 python3.12-venv
-Используйте код с осторожностью.
-
-2. Создание окружения и установка зависимостей
-
-bash
-python3.12 -m venv .venv
-source .venv/bin/activate
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
-Используйте код с осторожностью.
+chmod +x setup.sh
+./setup.sh
 
 3. Подготовка данных, запуск и просмотр метрик
 
