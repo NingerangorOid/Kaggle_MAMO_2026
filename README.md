@@ -24,13 +24,14 @@ chmod +x setup.sh
 
 Поместите оригинальные файлы соревнования (train.csv, test.csv, sample_submission.csv) в папку data/, затем выполните полный цикл расчёта:
 bash
+source .venv/bin/activate
 python run.py all
 Используйте код с осторожностью.
-После завершения (около 10–15 секунд) сформируются итоговый файл посылки submission.csv (4968 строк, столбцы id,prediction) и обновлённый отчёт REPORT.md. Посмотреть итоговые значения WAPE, MASE и сравнение с бейзлайнами можно в терминале:
+После завершения сформируются итоговый файл посылки submission.csv (4968 строк, столбцы id,prediction) и обновлённый отчёт REPORT.md. Посмотреть итоговые значения WAPE, MASE и сравнение с бейзлайнами можно в терминале:
 bash
 cat REPORT.md
 cat artifacts/validation_metrics.csv
-Используйте код с осторожностью.
+
 
 4. Проверка формата посылки и детерминированности (WAPE)
 
@@ -39,7 +40,7 @@ bash
 python scripts/check_submission.py submission.csv
 python scripts/verify_official_metrics.py
 python scripts/verify_reproduction.py
-Используйте код с осторожностью.
+
 
 Полученный результат
 
@@ -69,7 +70,6 @@ artifacts/                        сохранённые веса (.npz), мет
 submission.csv                    итоговый файл предсказаний для Kaggle
 data/                             директория для входных данных (исключена из Git)
 
-Используйте код с осторожностью.
 
 Доступные режимы запуска run.py
 
