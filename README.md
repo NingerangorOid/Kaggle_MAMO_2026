@@ -22,11 +22,11 @@ chmod +x setup.sh
 
 3. Подготовка данных, запуск и просмотр метрик
 
-Поместите оригинальные файлы соревнования (train.csv, test.csv, sample_submission.csv) в папку data/, затем выполните полный цикл расчёта:
+Поместите файлы соревнования (train.csv, test.csv, sample_submission.csv) в папку data/, затем можно запускать:
 bash
 source .venv/bin/activate
 python run.py all
-Используйте код с осторожностью.
+
 После завершения сформируются итоговый файл посылки submission.csv (4968 строк, столбцы id,prediction) и обновлённый отчёт REPORT.md. Посмотреть итоговые значения WAPE, MASE и сравнение с бейзлайнами можно в терминале:
 bash
 cat REPORT.md
