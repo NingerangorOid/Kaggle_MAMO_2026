@@ -3,7 +3,7 @@
   "numpy": "2.3.5",
   "pandas": "3.0.1",
   "seed": 2026,
-  "candidate": "blend:robust_blend:0.25",
+  "candidate": "blend:robust_blend:0.4",
   "data": {
     "files_sha256": {
       "train.csv": "a603d44918bd00e9583f8e3b44e7fad7826d81958ce97bcc84dc07c1f9c615a3",
@@ -36,9 +36,9 @@
     "top10_absolute_volume_share": 0.3156401516522018,
     "official_evaluator_sha256": "9dd0cecd8e03e117d9ebb22f266fdad69b35d082fd574d9b75b8902b5d4c46f3"
   },
-  "config_sha256": "2a7f2b35707594ea47378f1bb050e9a3a08ccdcfb36447663f2c73ea3770d925",
-  "submission_sha256": "c2adbe1a2d0aba9f3515153094fce3dabbf4eeee713f1ac379447bb8ba11eed5",
-  "train_and_predict_seconds": 17.53,
+  "config_sha256": "621040c88681b6b2bb43bb8195f40bc2d1b37ed2dc91aa60871c532dccef7fa8",
+  "submission_sha256": "e9eb01aff07d7f6e1deead15d2334857a24b51a21c72e2a4be24f83650e99c46",
+  "train_and_predict_seconds": 15.683,
   "kaggle_submission": "not submitted by this program",
   "kaggle_score": null
 }

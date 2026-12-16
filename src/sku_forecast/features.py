@@ -100,7 +100,7 @@ def make_features(history, origin_month, horizon=3, units=None, n_units=1):
 
     # Склеиваем в порядке horizon-major (все SKU на h=1, потом h=2, потом h=3) и обрезаем выбросы
     return np.clip(np.concatenate(xs), -10, 10), np.concatenate(scales), np.concatenate(bases)
-
+    #всего 43 нейрона входного слоя
 
 def training_examples(values, months, cutoff, config, units):
 
