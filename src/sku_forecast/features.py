@@ -44,7 +44,7 @@ def make_features(history, origin_month, horizon=3, units=None, n_units=1):
 
     n = len(history)
 
-    # Индивидуальный масштаб каждого SKU (защищён от деления на ноль порогом 1.0)
+    # Индивидуальный масштаб каждого SKU за 12 мес. (защищён от деления на ноль порогом 1.0)
     scale = np.maximum(np.abs(history[:, -12:]).mean(axis=1), 1.0)
 
     # 1. Лаговые признаки: 12 последних месяцев (t-11 ... t)

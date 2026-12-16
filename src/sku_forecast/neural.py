@@ -11,6 +11,7 @@ class ResidualMLP:
         self.config = dict(config)
         self.seed = seed
 
+    #Расчёт ошибки и градиентов
     def _loss_gradients(self, x, y, weights):
         # w - weights, b - bias (смещение) 1 и 2 - первый и второй слой
         w1, b1, w2, b2 = self.params
@@ -50,6 +51,8 @@ class ResidualMLP:
         # общая функция потерь + список из 4 градиентов.
         return float(loss + penalty), [grad_w1, grad_b1, grad_w2, grad_b2]
 
+    # Обучение нейросети.
+    # Считает и запоминает center и std для Z-нормализации входа
     def fit(self, x, y, scales):
         rng = np.random.default_rng(self.seed)
 
@@ -109,6 +112,7 @@ class ResidualMLP:
             self.losses.append(epoch_loss / len(x))
         return self
 
+    # предсказание поправки r
     def predict(self, x):
         w1, b1, w2, b2 = self.params
         x = (x - self.center) / self.std
@@ -123,7 +127,7 @@ class ResidualMLP:
                             **{f"p{i}": p for i, p in enumerate(self.params)})
 
 
-    #загружает оные
+    #загружает параметры обученной модели, чтобы не переобучаться
     @classmethod
     def load(cls, path, config):
         obj = cls(config)

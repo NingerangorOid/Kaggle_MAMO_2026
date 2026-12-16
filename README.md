@@ -8,6 +8,10 @@ UTMN SKU Sales Forecast 2026.
 
 Для работы требуются зафиксированные версии библиотек из requirements.txt и Python 3.12.
 
+
+для линукса
+
+
 1. Клонирование репозитория и установка Python 3.12
 bash 
 sudo apt update
@@ -24,7 +28,7 @@ chmod +x setup.sh
 
 Поместите файлы соревнования (train.csv, test.csv, sample_submission.csv) в папку data/, затем можно запускать:
 bash
-source .venv/bin/activate
+pip install -r requirements.txt
 python run.py all
 
 После завершения сформируются итоговый файл посылки submission.csv (4968 строк, столбцы id,prediction) и обновлённый отчёт REPORT.md. Посмотреть итоговые значения WAPE, MASE и сравнение с бейзлайнами можно в терминале:
